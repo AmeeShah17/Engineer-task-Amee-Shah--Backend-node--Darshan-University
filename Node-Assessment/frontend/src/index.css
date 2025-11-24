@@ -1,0 +1,23 @@
+/* Basic styling for modern dashboard look (Option B) */
+* { box-sizing: border-box; }
+body, html, #root { height: 100%; margin: 0; }
+.app { display:flex; min-height:100vh; }
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg,#0f172a,#0b1220);
+  color: #fff; padding:24px;
+}
+.brand { font-size:20px; font-weight:700; margin-bottom:8px; }
+.main { flex:1; padding:20px; }
+.topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+.card { background:#fff; border-radius:12px; padding:16px; box-shadow:0 8px 24px rgba(16,24,40,0.06); }
+.btn { padding:8px 12px; border-radius:8px; border:none; cursor:pointer; font-weight:600; }
+.btn.primary { background:#2563eb; color:#fff; }
+.form-row { margin-bottom:12px; }
+input[type="text"], input[type="email"], input[type="password"], select {
+  width:100%; padding:10px; border-radius:8px; border:1px solid #e6eefc; background:#f9fbff;
+}
+.table { width:100%; border-collapse:collapse; margin-top:12px; }
+.table th, .table td { padding:12px 10px; text-align:left; border-bottom:1px solid #f1f5f9; }
+.table th { color:#6b7280; font-size:13px; font-weight:600; }
+@media (max-width:900px){ .sidebar{display:none;} .app{flex-direction:column;} }

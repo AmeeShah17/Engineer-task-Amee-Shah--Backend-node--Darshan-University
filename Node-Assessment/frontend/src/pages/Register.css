@@ -1,0 +1,85 @@
+.reg-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff 0%, #dbeafe 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.reg-card {
+  background: #fff;
+  width: 600px;
+  padding: 32px;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+  animation: fadeIn 0.4s ease;
+}
+
+.reg-card h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.subtext {
+  color: #64748b;
+  margin: 6px 0 22px;
+}
+
+.reg-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.reg-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.reg-field.full {
+  grid-column: 1 / -1;
+}
+
+.reg-field label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.reg-field input,
+.reg-field select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #dbe1f1;
+  font-size: 14px;
+  background: #f8faff;
+}
+
+.reg-btn {
+  grid-column: 1 / -1;
+  margin-top: 12px;
+  padding: 12px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.reg-btn:hover {
+  background: #1e4fd4;
+}
+
+.reg-footer {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.reg-footer a {
+  color: #2563eb;
+  font-weight: 600;
+}
